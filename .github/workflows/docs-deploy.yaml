@@ -41,7 +41,7 @@ jobs:
         run: pnpm run build --filter @pouchr/docs
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: apps/docs/.vitepress/dist
           
